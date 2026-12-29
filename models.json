@@ -12,6 +12,25 @@
       "trained_on": "Bangla Wikipedia 5000 লেখা + Bangla_SFT_10000_diverse (8373টি, 2 epoch)",
       "url": "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/learning-10m-sft.bcm2",
       "sha256": "848089eb0e5fdd77de878a3516266a7819683d33f4e2d457b90b2768099667eb"
+    },
+    {
+      "id": "bangla-chat-v1-sft-epoch1",
+      "name": "বাংলা চ্যাট v1 SFT (124M)",
+      "params": 123688704,
+      "size_bytes": 155245967,
+      "language": "bn",
+      "version": "1.0",
+      "description": "124M বাংলা মডেল, SFT epoch 1। Package-এর ভেতরে মডেল (.bcm) আর tokenizer (tok.bin) দুটোই আছে। ফোনে LoRA training এই মডেলেই হয়।",
+      "format": "bcm",
+      "trained_on": "Bangla corpus pretraining + SFT epoch 1",
+      "url": "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/bangla-chat-v1-sft-epoch1.zip",
+      "sha256": "6fb5fa356b8fbd5a5fc1e071810079aa27cae882413bdffb28f580d66c375027",
+      "parts": [
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/bangla-chat-v1-sft-epoch1.zip.part-00",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/bangla-chat-v1-sft-epoch1.zip.part-01",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/bangla-chat-v1-sft-epoch1.zip.part-02",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/bangla-chat-v1-sft-epoch1.zip.part-03"
+      ]
     }
   ]
 }
