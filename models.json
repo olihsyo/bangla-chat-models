@@ -31,6 +31,32 @@
         "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/bangla-chat-v1-sft-epoch1.zip.part-02",
         "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/bangla-chat-v1-sft-epoch1.zip.part-03"
       ]
+    },
+    {
+      "description": "Hugging Face-এর Qwen2.5-3B-Instruct GGUF মডেল। বাংলা মোটামুটি স্বাভাবিকভাবে বলতে পারে। 8GB RAM ফোনে চলবে, উত্তর পেতে একটু সময় লাগতে পারে।",
+      "format": "gguf",
+      "id": "qwen2.5-3b-instruct-q4km",
+      "language": "bn+en",
+      "name": "Qwen2.5 3B Instruct (GGUF)",
+      "params": 3085938688,
+      "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+      "size_bytes": 2104932768,
+      "trained_on": "Alibaba Qwen2.5 (Hugging Face: Qwen/Qwen2.5-3B-Instruct-GGUF)",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/main/qwen2.5-3b-instruct-q4_k_m.gguf",
+      "version": "Q4_K_M"
+    },
+    {
+      "description": "Hugging Face-এর Qwen2.5-1.5B-Instruct GGUF মডেল। 3B-এর চেয়ে ছোট ও দ্রুত, বাংলা তুলনামূলক দুর্বল।",
+      "format": "gguf",
+      "id": "qwen2.5-1.5b-instruct-q4km",
+      "language": "bn+en",
+      "name": "Qwen2.5 1.5B Instruct (GGUF)",
+      "params": 1543714304,
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "size_bytes": 1117320736,
+      "trained_on": "Alibaba Qwen2.5 (Hugging Face: Qwen/Qwen2.5-1.5B-Instruct-GGUF)",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "version": "Q4_K_M"
     }
   ]
 }
