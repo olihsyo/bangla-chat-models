@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "learning-10m-sft",
+      "name": "Learning 10M SFT",
+      "params": 10122240,
+      "size_bytes": 20447565,
+      "language": "bn",
+      "version": "1.0",
+      "description": "নিজে বানানো 10M বাংলা মডেল। Bangla Wikipedia pretraining + 8,373 SFT উদাহরণ। ছোট মডেল, উত্তর ছোট ও মাঝে মাঝে ভুল হতে পারে।",
+      "format": "bcm2",
+      "trained_on": "Bangla Wikipedia 5000 লেখা + Bangla_SFT_10000_diverse (8373টি, 2 epoch)",
+      "url": "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/learning-10m-sft.bcm2",
+      "sha256": "848089eb0e5fdd77de878a3516266a7819683d33f4e2d457b90b2768099667eb"
+    }
+  ]
+}
