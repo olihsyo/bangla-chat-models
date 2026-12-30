@@ -57,6 +57,41 @@
       "trained_on": "Alibaba Qwen2.5 (Hugging Face: Qwen/Qwen2.5-1.5B-Instruct-GGUF)",
       "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf",
       "version": "Q4_K_M"
+    },
+    {
+      "id": "banglagptai1.0-q4km",
+      "name": "BanglaGptAi1.0 (GGUF)",
+      "params": 494032768,
+      "size_bytes": 401140608,
+      "language": "bn+en",
+      "version": "Q4_K_M",
+      "description": "Hugging Face-এর sumitsen/BanglaGptAi1.0 বাংলা মডেল, GGUF Q4_K_M করে দেওয়া। ছোট 0.5B মডেল, ফোনে দ্রুত চলবে; উত্তর ছোট ও মাঝে মাঝে ভুল হতে পারে।",
+      "format": "gguf",
+      "trained_on": "sumitsen/BanglaGptAi1.0 (Hugging Face, Apache 2.0), Qwen2 architecture",
+      "url": "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf",
+      "sha256": "6b8465241472370e38d1e13a5d602f0dabd79552e625929bdb95b5bb736c5cfc",
+      "parts": [
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part00",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part01",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part02",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part03",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part04",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part05",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part06",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part07",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part08",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part09",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part10",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part11",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part12",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part13",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part14",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part15",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part16",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part17",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part18",
+        "https://github.com/olihsyo/bangla-chat-models/releases/download/models-v1/BanglaGptAi1.0-Q4_K_M.gguf.part19"
+      ]
     }
   ]
 }
